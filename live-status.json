@@ -3,11 +3,16 @@
   "repository": "softm/realestate-data-006",
   "runId": "50530840175",
   "runUrl": "https://github.com/softm/realestate-data-006/actions/runs/50530840175",
-  "status": "running",
-  "collectionStatus": "running",
+  "status": "idle",
+  "collectionStatus": "partial",
   "event": "schedule",
   "startedAt": "2026-12-19T19:38:13.596169+00:00",
-  "updatedAt": "2026-12-19T19:38:13.596169+00:00",
-  "expiresAt": "2026-12-19T20:03:13.596169+00:00",
-  "message": "실제 수집 실행 중"
+  "finishedAt": "2026-12-19T19:46:24.160677+00:00",
+  "updatedAt": "2026-12-19T19:50:43.976561+00:00",
+  "expiresAt": null,
+  "requests": 78,
+  "success": 56,
+  "failed": 22,
+  "stopReason": null,
+  "message": "정상 종료 · 다음 실행 대기"
 }
